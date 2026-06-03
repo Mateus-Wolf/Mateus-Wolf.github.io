@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Mateus Wolf",
+    "role": "QA Junior & Estudiante de ADS",
+    "subtitle": "Explorando la frontera del desarrollo asistido por IA",
+    "cta_projects": "Ver Proyectos",
+    "cta_github": "GitHub",
+    "cta_linkedin": "LinkedIn"
+  },
+  "about": {
+    "section_title": "Sobre Mí",
+    "bio_1": "Soy QA Junior, trabajando con pruebas manuales, creación y ejecución de casos de prueba, validación de funcionalidades y comunicación constante con el equipo de desarrollo para garantizar la calidad de las entregas.",
+    "bio_2": "Actualmente cursando Análisis y Desarrollo de Sistemas en UNICESSUC, vengo explorando el lado técnico del desarrollo de software a través del vibe coding con agentes de IA — donde defino el alcance, arquitecto las soluciones y orquesto múltiples agentes durante el desarrollo.",
+    "bio_3": "Tengo interés en crecer en el área de Calidad de Software, especialmente en pruebas manuales, creación de escenarios robustos y, en el futuro, pruebas automatizadas.",
+    "skills_title": "Habilidades e Intereses",
+    "skills": ["QA Manual", "Casos de Prueba", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Análisis de Sistemas", "Claude", "Gemini"]
+  },
+  "projects": {
+    "section_title": "Proyectos",
+    "section_subtitle": "Desarrollados con vibe coding y agentes de IA",
+    "badge": "Vibe Coding + AI Agents",
+    "view_github": "Ver en GitHub",
+    "velo": {
+      "title": "Velo",
+      "description": "Sistema web completo de agendamiento para profesionales autónomos en múltiples locales (clínicas, estudios, consultorios). Definí el problema, arquitecté la solución, tomé todas las decisiones de producto y orquesté múltiples agentes de IA durante todo el desarrollo."
+    },
+    "homedownloader": {
+      "title": "Home Downloader",
+      "description": "Aplicación de escritorio para Windows orientada a descarga y organización de videos y audios de YouTube. Posee sistema de carpetas jerárquico, soporte multi-usuario e integración directa con el Explorador de Archivos. Responsable de la definición del producto, arquitectura y validación final."
+    }
+  },
+  "footer": {
+    "made_with": "Hecho con",
+    "and": "y",
+    "vibe_coding": "vibe coding",
+    "rights": "Todos los derechos reservados.",
+    "by": "por Mateus Wolf"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Mateus Wolf",
+    "role": "Junior QA & ADS Student",
+    "subtitle": "Exploring the frontier of AI-assisted development",
+    "cta_projects": "See Projects",
+    "cta_github": "GitHub",
+    "cta_linkedin": "LinkedIn"
+  },
+  "about": {
+    "section_title": "About Me",
+    "bio_1": "I'm a Junior QA Engineer working with manual testing, test case creation and execution, feature validation, and constant communication with the development team to ensure quality delivery.",
+    "bio_2": "Currently studying Systems Analysis and Development at UNICESSUC, I've been exploring the technical side of software development through vibe coding with AI agents — defining scope, architecting solutions, and orchestrating multiple agents throughout development.",
+    "bio_3": "I'm interested in growing in the Software Quality field, especially in manual testing, robust scenario creation, and eventually automated testing.",
+    "skills_title": "Skills & Interests",
+    "skills": ["Manual QA", "Test Cases", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Systems Analysis", "Claude", "Gemini"]
+  },
+  "projects": {
+    "section_title": "Projects",
+    "section_subtitle": "Built with vibe coding and AI agents",
+    "badge": "Vibe Coding + AI Agents",
+    "view_github": "View on GitHub",
+    "velo": {
+      "title": "Velo",
+      "description": "Full-featured web scheduling system for freelance professionals working across multiple locations (clinics, studios, offices). I defined the problem, architected the solution, made all product and architecture decisions, and orchestrated multiple AI agents throughout the entire development."
+    },
+    "homedownloader": {
+      "title": "Home Downloader",
+      "description": "Windows desktop application focused on downloading and organizing YouTube videos and audio. Features a hierarchical folder system, multi-user support, and direct File Explorer integration. Responsible for product definition, architecture, and final validation."
+    }
+  },
+  "footer": {
+    "made_with": "Made with",
+    "and": "and",
+    "vibe_coding": "vibe coding",
+    "rights": "All rights reserved.",
+    "by": "by Mateus Wolf"
+  }
+}

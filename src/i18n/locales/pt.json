@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "Mateus Wolf",
+    "role": "QA Júnior & Estudante de ADS",
+    "subtitle": "Explorando a fronteira do desenvolvimento assistido por IA",
+    "cta_projects": "Ver Projetos",
+    "cta_github": "GitHub",
+    "cta_linkedin": "LinkedIn"
+  },
+  "about": {
+    "section_title": "Sobre Mim",
+    "bio_1": "Sou QA Júnior, atuando com testes manuais, criação e execução de casos de teste, validação de funcionalidades e comunicação constante com o time de desenvolvimento para garantir a qualidade das entregas.",
+    "bio_2": "Atualmente cursando Análise e Desenvolvimento de Sistemas no UNICESSUC, venho explorando o lado técnico do desenvolvimento de software através do vibe coding com agentes de IA — onde defino o escopo, arquiteto as soluções e orquestro múltiplos agentes durante o desenvolvimento.",
+    "bio_3": "Tenho interesse em crescer na área de Qualidade de Software, especialmente em testes manuais, criação de cenários robustos e, futuramente, testes automatizados.",
+    "skills_title": "Habilidades & Interesses",
+    "skills": ["QA Manual", "Casos de Teste", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Análise de Sistemas", "Claude", "Gemini"]
+  },
+  "projects": {
+    "section_title": "Projetos",
+    "section_subtitle": "Desenvolvidos com vibe coding e agentes de IA",
+    "badge": "Vibe Coding + AI Agents",
+    "view_github": "Ver no GitHub",
+    "velo": {
+      "title": "Velo",
+      "description": "Sistema web completo de agendamento para profissionais autônomos em múltiplos locais (clínicas, estúdios, consultórios). Eu defini o problema, arquitetei a solução, tomei todas as decisões de produto e orquestrei múltiplos agentes de IA durante todo o desenvolvimento."
+    },
+    "homedownloader": {
+      "title": "Home Downloader",
+      "description": "Aplicação desktop para Windows focada em download e organização de vídeos e áudios do YouTube. Possui sistema de pastas hierárquico, suporte multi-usuário e integração direta com o Explorador de Arquivos. Responsável pela definição do produto, arquitetura e validação final."
+    }
+  },
+  "footer": {
+    "made_with": "Feito com",
+    "and": "e",
+    "vibe_coding": "vibe coding",
+    "rights": "Todos os direitos reservados.",
+    "by": "por Mateus Wolf"
+  }
+}
