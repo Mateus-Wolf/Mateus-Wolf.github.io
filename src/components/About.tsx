@@ -100,7 +100,7 @@ export default function About() {
             {/* Info grid */}
             <div className="mt-8 grid grid-cols-2 gap-4">
               {[
-                { icon: '🎓', label: 'UNICESSUC', sub: 'ADS' },
+                { icon: '🎓', label: 'UNICESUSC', sub: 'Tecnólogo ADS' },
                 { icon: '🧪', label: 'QA Manual', sub: 'Testes' },
                 { icon: '📍', label: 'Florianópolis', sub: 'SC, Brasil 🇧🇷' },
                 { icon: '💼', label: 'Open to work', sub: 'QA / Dev' },

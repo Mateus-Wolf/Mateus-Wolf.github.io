@@ -8,7 +8,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Mateus Wolf",
-    "role": "Junior QA & ADS Student",
+    "role": "Junior QA & ADS Technologist",
     "subtitle": "Exploring the frontier of AI-assisted development",
     "cta_projects": "See Projects",
     "cta_github": "GitHub",
@@ -17,7 +17,7 @@
   "about": {
     "section_title": "About Me",
     "bio_1": "I'm a Junior QA Engineer working with manual testing, test case creation and execution, feature validation, and constant communication with the development team to ensure quality delivery.",
-    "bio_2": "Currently studying Systems Analysis and Development at UNICESSUC, I've been exploring the technical side of software development through vibe coding with AI agents — defining scope, architecting solutions, and orchestrating multiple agents throughout development.",
+    "bio_2": "As a Systems Analysis and Development Technologist graduated from UNICESUSC, I've been exploring the technical side of software development through vibe coding with AI agents — defining scope, architecting solutions, and orchestrating multiple agents throughout development.",
     "bio_3": "I'm interested in growing in the Software Quality field, especially in manual testing, robust scenario creation, and eventually automated testing.",
     "skills_title": "Skills & Interests",
     "skills": ["Manual QA", "Test Cases", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Systems Analysis", "Claude", "Gemini"]
