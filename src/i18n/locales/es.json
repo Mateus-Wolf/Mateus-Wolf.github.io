@@ -27,6 +27,7 @@
     "section_subtitle": "Desarrollados con vibe coding y agentes de IA",
     "badge": "Vibe Coding + AI Agents",
     "view_github": "Ver en GitHub",
+    "view_live": "Ver Demo en Vivo",
     "velo": {
       "title": "Velo",
       "description": "Sistema web completo de agendamiento para profesionales autónomos en múltiples locales (clínicas, estudios, consultorios). Definí el problema, arquitecté la solución, tomé todas las decisiones de producto y orquesté múltiples agentes de IA durante todo el desarrollo."
@@ -34,6 +35,10 @@
     "homedownloader": {
       "title": "Home Downloader",
       "description": "Aplicación de escritorio para Windows orientada a descarga y organización de videos y audios de YouTube. Posee sistema de carpetas jerárquico, soporte multi-usuario e integración directa con el Explorador de Archivos. Responsable de la definición del producto, arquitectura y validación final."
+    },
+    "lolassistant": {
+      "title": "Asistente Táctico LoL",
+      "description": "Herramienta web interactiva para análisis de drafts y lectura táctica de composiciones en League of Legends, sincronizada en tiempo real vía Riot Data Dragon API. Filtra campeones por carril y rol, genera informes tácticos detallados con balance AP/AD, teamfight, CC y movilidad."
     }
   },
   "footer": {

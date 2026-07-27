@@ -24,6 +24,18 @@ const PROJECTS = [
     ],
     isVibeCoding: true,
   },
+  {
+    key: 'lolassistant',
+    githubUrl: 'https://github.com/Mateus-Wolf/lol-assistant',
+    liveUrl: 'https://mateus-wolf.github.io/lol-assistant/',
+    tags: [
+      { label: 'React' },
+      { label: 'Vite' },
+      { label: 'TailwindCSS' },
+      { label: 'Riot API' },
+    ],
+    isVibeCoding: true,
+  },
 ]
 
 export default function Projects() {
@@ -65,6 +77,7 @@ export default function Projects() {
                 description={t(`projects.${project.key}.description`)}
                 tags={project.tags}
                 githubUrl={project.githubUrl}
+                liveUrl={project.liveUrl}
                 isVibeCoding={project.isVibeCoding}
               />
             </div>

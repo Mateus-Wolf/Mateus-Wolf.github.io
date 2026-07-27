@@ -10,6 +10,7 @@ interface ProjectCardProps {
   description: string
   tags: Tag[]
   githubUrl: string
+  liveUrl?: string
   isVibeCoding?: boolean
 }
 
@@ -26,7 +27,15 @@ const ArrowIcon = () => (
   </svg>
 )
 
-export default function ProjectCard({ title, description, tags, githubUrl, isVibeCoding = false }: ProjectCardProps) {
+const ExternalLinkIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    <polyline points="15 3 21 3 21 9" />
+    <line x1="10" y1="14" x2="21" y2="3" />
+  </svg>
+)
+
+export default function ProjectCard({ title, description, tags, githubUrl, liveUrl, isVibeCoding = false }: ProjectCardProps) {
   const { t } = useTranslation()
 
   return (
@@ -84,27 +93,52 @@ export default function ProjectCard({ title, description, tags, githubUrl, isVib
         ))}
       </div>
 
-      {/* GitHub link */}
-      <a
-        href={githubUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        id={`project-${title.toLowerCase().replace(/\s+/g, '-')}-github`}
-        className="flex items-center gap-2 text-sm font-medium transition-all self-start group/link"
-        style={{ color: 'var(--accent-primary)' }}
-        onMouseEnter={e => {
-          e.currentTarget.style.color = 'var(--accent-secondary)'
-        }}
-        onMouseLeave={e => {
-          e.currentTarget.style.color = 'var(--accent-primary)'
-        }}
-      >
-        <GitHubIcon />
-        <span>{t('projects.view_github')}</span>
-        <span className="transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5">
-          <ArrowIcon />
-        </span>
-      </a>
+      {/* Links row */}
+      <div className="flex items-center gap-4 flex-wrap">
+        <a
+          href={githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          id={`project-${title.toLowerCase().replace(/\s+/g, '-')}-github`}
+          className="flex items-center gap-2 text-sm font-medium transition-all self-start group/link"
+          style={{ color: 'var(--accent-primary)' }}
+          onMouseEnter={e => {
+            e.currentTarget.style.color = 'var(--accent-secondary)'
+          }}
+          onMouseLeave={e => {
+            e.currentTarget.style.color = 'var(--accent-primary)'
+          }}
+        >
+          <GitHubIcon />
+          <span>{t('projects.view_github')}</span>
+          <span className="transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5">
+            <ArrowIcon />
+          </span>
+        </a>
+
+        {liveUrl && (
+          <a
+            href={liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            id={`project-${title.toLowerCase().replace(/\s+/g, '-')}-live`}
+            className="flex items-center gap-2 text-sm font-medium transition-all self-start group/live"
+            style={{ color: 'var(--accent-secondary)' }}
+            onMouseEnter={e => {
+              e.currentTarget.style.opacity = '0.75'
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.opacity = '1'
+            }}
+          >
+            <ExternalLinkIcon />
+            <span>{t('projects.view_live')}</span>
+            <span className="transition-transform group-hover/live:translate-x-0.5 group-hover/live:-translate-y-0.5">
+              <ArrowIcon />
+            </span>
+          </a>
+        )}
+      </div>
     </div>
   )
 }
