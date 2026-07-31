@@ -92,12 +92,11 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#home" className="flex items-center gap-2 group" aria-label="Mateus Wolf — Home">
-          <div
-            className="w-9 h-9 rounded-xl flex items-center justify-center text-white font-bold text-sm font-heading"
-            style={{ background: 'linear-gradient(135deg, var(--accent-primary), var(--accent-secondary))' }}
-          >
-            MW
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="MW Logo"
+            className="w-9 h-9 rounded-xl shadow-sm group-hover:scale-105 transition-transform"
+          />
           <span
             className="font-heading font-semibold text-base hidden sm:block transition-colors"
             style={{ color: 'var(--text-primary)' }}

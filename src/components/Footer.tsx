@@ -32,12 +32,11 @@ export default function Footer() {
 
           {/* Brand */}
           <div className="flex items-center gap-3">
-            <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center text-white font-bold text-xs font-heading"
-              style={{ background: 'linear-gradient(135deg, var(--accent-primary), var(--accent-secondary))' }}
-            >
-              MW
-            </div>
+            <img
+              src="/favicon.svg"
+              alt="MW Logo"
+              className="w-8 h-8 rounded-lg opacity-90 hover:opacity-100 transition-opacity"
+            />
             <span
               className="font-heading font-semibold text-sm"
               style={{ color: 'var(--text-primary)' }}
