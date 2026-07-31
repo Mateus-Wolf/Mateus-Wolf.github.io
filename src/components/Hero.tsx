@@ -51,7 +51,7 @@ export default function Hero() {
             >
               <span className="vibe-badge text-xs">
                 <span>🤖</span>
-                <span>Vibe Coder</span>
+                <span>AI-Assisted</span>
               </span>
             </div>
           </div>

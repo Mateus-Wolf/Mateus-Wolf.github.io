@@ -12,6 +12,7 @@ interface ProjectCardProps {
   githubUrl: string
   liveUrl?: string
   isVibeCoding?: boolean
+  onOpenModal?: () => void
 }
 
 const GitHubIcon = () => (
@@ -35,19 +36,29 @@ const ExternalLinkIcon = () => (
   </svg>
 )
 
-export default function ProjectCard({ title, description, tags, githubUrl, liveUrl, isVibeCoding = false }: ProjectCardProps) {
+export default function ProjectCard({ title, description, tags, githubUrl, liveUrl, isVibeCoding = false, onOpenModal }: ProjectCardProps) {
   const { t } = useTranslation()
 
   return (
     <div
-      className="glass-card p-7 flex flex-col gap-5 h-full relative overflow-hidden group"
+      onClick={onOpenModal}
+      className="glass-card p-7 flex flex-col gap-5 h-full relative overflow-hidden group cursor-pointer transition-all hover:border-purple-500/40"
       style={{ minHeight: '320px' }}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          onOpenModal?.()
+        }
+      }}
+      aria-label={`${title} - Clique para abrir detalhes do projeto`}
     >
       {/* Glow on hover */}
       <div
         className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
         style={{
-          background: 'radial-gradient(ellipse at top left, rgba(168,85,247,0.08), transparent 60%)',
+          background: 'radial-gradient(ellipse at top left, rgba(16,185,129,0.08), transparent 60%)',
         }}
       />
 
@@ -94,18 +105,19 @@ export default function ProjectCard({ title, description, tags, githubUrl, liveU
       </div>
 
       {/* Links row */}
-      <div className="flex items-center gap-4 flex-wrap">
+      <div className="flex items-center gap-6 pt-2 border-t" style={{ borderColor: 'var(--glass-border)' }}>
         <a
           href={githubUrl}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={(e) => e.stopPropagation()}
           id={`project-${title.toLowerCase().replace(/\s+/g, '-')}-github`}
-          className="flex items-center gap-2 text-sm font-medium transition-all self-start group/link"
+          className="flex items-center gap-2 text-sm font-medium transition-all group/link"
           style={{ color: 'var(--accent-primary)' }}
-          onMouseEnter={e => {
+          onMouseEnter={(e) => {
             e.currentTarget.style.color = 'var(--accent-secondary)'
           }}
-          onMouseLeave={e => {
+          onMouseLeave={(e) => {
             e.currentTarget.style.color = 'var(--accent-primary)'
           }}
         >
@@ -121,14 +133,15 @@ export default function ProjectCard({ title, description, tags, githubUrl, liveU
             href={liveUrl}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
             id={`project-${title.toLowerCase().replace(/\s+/g, '-')}-live`}
-            className="flex items-center gap-2 text-sm font-medium transition-all self-start group/live"
-            style={{ color: 'var(--accent-secondary)' }}
-            onMouseEnter={e => {
-              e.currentTarget.style.opacity = '0.75'
+            className="flex items-center gap-2 text-sm font-medium transition-all group/live"
+            style={{ color: 'var(--accent-primary)' }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = 'var(--accent-secondary)'
             }}
-            onMouseLeave={e => {
-              e.currentTarget.style.opacity = '1'
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = 'var(--accent-primary)'
             }}
           >
             <ExternalLinkIcon />

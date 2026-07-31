@@ -2,6 +2,7 @@ import './i18n'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
+import AIWorkflow from './components/AIWorkflow'
 import Projects from './components/Projects'
 import Footer from './components/Footer'
 import { useTheme } from './hooks/useTheme'
@@ -23,6 +24,7 @@ function App() {
         <main>
           <Hero />
           <About />
+          <AIWorkflow />
           <Projects />
         </main>
         <Footer />

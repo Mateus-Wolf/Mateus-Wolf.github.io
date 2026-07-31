@@ -2,49 +2,183 @@
   "nav": {
     "home": "Inicio",
     "about": "Sobre mí",
+    "process": "Proceso",
     "projects": "Proyectos",
     "contact": "Contacto"
   },
   "hero": {
     "greeting": "Hola, soy",
     "name": "Mateus Wolf",
-    "role": "QA Junior & Tecnólogo en ADS",
-    "subtitle": "Explorando la frontera del desarrollo asistido por IA",
-    "cta_projects": "Ver Proyectos",
+    "role": "QA Engineer | Front-end Developer",
+    "subtitle": "QA profesional con experiencia en calidad de software y desarrollador de aplicaciones modernas utilizando React, FastAPI e IA como herramienta de productividad.",
+    "cta_projects": "Ver Proyectos Personales",
     "cta_github": "GitHub",
     "cta_linkedin": "LinkedIn"
   },
   "about": {
     "section_title": "Sobre Mí",
-    "bio_1": "Soy QA Junior, trabajando con pruebas manuales, creación y ejecución de casos de prueba, validación de funcionalidades y comunicación constante con el equipo de desarrollo para garantizar la calidad de las entregas.",
-    "bio_2": "Como Tecnólogo en Análisis y Desarrollo de Sistemas graduado de la UNICESUSC, vengo explorando el lado técnico del desarrollo de software a través del vibe coding con agentes de IA — donde defino el alcance, arquitecto las soluciones y orquesto múltiples agentes durante el desarrollo.",
-    "bio_3": "Tengo interés en crecer en el área de Calidad de Software, especialmente en pruebas manuales, creación de escenarios robustos y, en el futuro, pruebas automatizadas.",
-    "skills_title": "Habilidades e Intereses",
-    "skills": ["QA Manual", "Casos de Prueba", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Análisis de Sistemas", "Claude", "Gemini"]
+    "bio_1": "Mi experiencia profesional está enfocada en Calidad de Software (QA Manual, creación y ejecución de casos de prueba, validación funcional y comunicación constante con el equipo de desarrollo). En paralelo, como entrenamiento y evolución técnica continua, desarrollo proyectos personales utilizando React, FastAPI y Supabase, aplicando la IA como herramienta para acelerar el aprendizaje.",
+    "goals_title": "🎯 Lo que busco (Objetivo Profesional)",
+    "goals": [
+      "QA Manual / QA Engineer",
+      "Desarrollador Front-end (React)"
+    ],
+    "skills_title": "Stack Principal y Competencias",
+    "stack": {
+      "frontend": {
+        "title": "🎨 Front-end",
+        "items": ["React", "TypeScript", "Tailwind CSS", "Vite"]
+      },
+      "backend": {
+        "title": "⚙️ Back-end y Base de Datos",
+        "items": ["FastAPI", "Python", "Supabase", "PostgreSQL"]
+      },
+      "tools": {
+        "title": "🛠️ Herramientas",
+        "items": ["Git", "GitHub", "Figma", "Postman"]
+      },
+      "qa": {
+        "title": "🧪 QA y Calidad",
+        "items": ["Casos de prueba", "Pruebas exploratorias", "Validación funcional", "Documentación"]
+      }
+    }
   },
   "projects": {
-    "section_title": "Proyectos",
-    "section_subtitle": "Desarrollados con vibe coding y agentes de IA",
-    "badge": "Vibe Coding + AI Agents",
+    "section_title": "Proyectos Personales",
+    "section_subtitle": "Proyectos creados para estudio, entrenamiento técnico y práctica utilizando la IA como herramienta de soporte",
+    "badge": "Proyecto Personal de Estudio",
     "view_github": "Ver en GitHub",
     "view_live": "Ver Demo en Vivo",
+    "view_details": "Ver Detalles del Proyecto",
+    "modal": {
+      "problem": "📌 El Problema",
+      "solution": "💡 La Solución",
+      "architecture": "🏗 Arquitectura & Tecnologías",
+      "architecture_flow": "🔄 Flujo de la Aplicación",
+      "role": "👤 Mi Rol",
+      "metrics": "📊 Métricas & Destacados",
+      "impact": "⚡ Puntos de Alto Impacto",
+      "ai_usage": "🤖 Uso Responsable de IA",
+      "learnings": "📚 Aprendizajes & Evolución",
+      "close": "Cerrar"
+    },
     "velo": {
       "title": "Velo",
-      "description": "Sistema web completo de agendamiento para profesionales autónomos en múltiples locales (clínicas, estudios, consultorios). Definí el problema, arquitecté la solución, tomé todas las decisiones de producto y orquesté múltiples agentes de IA durante todo el desarrollo."
+      "description": "Plataforma full-stack de gestión de citas creada para resolver la complejidad de profesionales autónomos que atienden en múltiples ubicaciones físicas con horarios independientes. Desarrollada con FastAPI y PostgreSQL/Supabase, cuenta con expedientes clínicos cifrados, notificaciones push mediante Firebase Cloud Messaging, asistente integrado (Google Gemini) para agendamiento por lenguaje natural y exportación de informes financieros.",
+      "problem": "Profesionales independientes (psicólogos, fisioterapeutas, entrenadores personales) atienden en múltiples locales físicos y enfrentan desorganización de horarios y expedientes sin seguridad.",
+      "solution": "Plataforma web centralizada donde el profesional registra múltiples locales de trabajo con horarios independientes, permite agendamiento público y gestiona expedientes cifrados.",
+      "architecture": "Arquitectura REST desacoplada. Backend en Python con FastAPI, SQLAlchemy, autenticación JWT + 2FA por e-mail y base de datos PostgreSQL (Supabase). Frontend SPA en React con Zustand.",
+      "architecture_flow": ["React (Frontend SPA)", "FastAPI (API REST)", "Supabase / PostgreSQL", "Firebase & Gemini"],
+      "impact": [
+        "Gestión de múltiples clínicas y sedes",
+        "Asistente IA (Gemini) en lenguaje natural",
+        "Notificaciones Push vía Firebase FCM",
+        "Autenticación JWT + 2FA por E-mail",
+        "Exportación financiera en PDF y Excel"
+      ],
+      "role": [
+        "Definición de Producto & Alcance",
+        "Arquitectura de Datos & Base de Datos",
+        "Desarrollo API REST FastAPI",
+        "Integración Google Gemini & Firebase",
+        "Cifrado de Expedientes Clínicos",
+        "Revisión Técnica, QA y Validación"
+      ],
+      "metrics": [
+        "17 Páginas & 12 Componentes React",
+        "16 Routers REST en API FastAPI",
+        "Autenticación JWT con 2FA por E-mail",
+        "Notificaciones Push vía Firebase FCM",
+        "Asistente IA (Gemini API) integrado",
+        "Exportación de Informes en Excel y PDF"
+      ],
+      "ai_usage": "La IA se utilizó para agilizar código repetitivo de backend y componentes React. Todo el modelado relacional, seguridad de JWT y lógica de negocio fueron diseñados y revisados manualmente.",
+      "learnings": "Profundicé conocimientos en autenticación 2FA por e-mail, gestión de tokens en cookies httpOnly, aislamiento multi-tenant y orquestación de APIs asíncronas."
     },
     "homedownloader": {
       "title": "Home Downloader",
-      "description": "Aplicación de escritorio para Windows orientada a descarga y organización de videos y audios de YouTube. Posee sistema de carpetas jerárquico, soporte multi-usuario e integración directa con el Explorador de Archivos. Responsable de la definición del producto, arquitectura y validación final."
+      "description": "Aplicación de escritorio para Windows con una interfaz nostálgica inspirada en Windows XP y 7, diseñada para resolver la falta de organización en la descarga de videos y audios de YouTube. Construida con Tauri (Rust), React y backend FastAPI en Python, se integra de forma nativa al Explorador de Archivos de Windows. Incluye gestión jerárquica de carpetas por usuario, conversión multimedia vía yt-dlp y ffmpeg, y autenticación local segura con JWT.",
+      "problem": "Dificultad para descargar y organizar videos/audios de YouTube directamente en la estructura de carpetas locales de Windows de forma segura.",
+      "solution": "Aplicación de escritorio nativa de Windows con estética retro (Windows XP/7) que realiza descargas vía yt-dlp/ffmpeg organizando los archivos en directorios locales.",
+      "architecture": "Aplicación híbrida de escritorio usando Tauri (Rust) encapsulando el frontend React, conectada a un micro-backend local FastAPI en Python.",
+      "architecture_flow": ["Tauri (Rust / UI XP/7)", "FastAPI (Micro-backend)", "yt-dlp & ffmpeg", "Windows File System"],
+      "impact": [
+        "Interfaz nostálgica inspirada en Windows XP y 7",
+        "Descarga automatizada de videos (MP4) y audios (MP3)",
+        "Integración nativa con el Explorador de Archivos",
+        "Multi-usuario local con autenticación bcrypt",
+        "Polling de progreso de descarga en tiempo real"
+      ],
+      "role": [
+        "Concepción de Producto & UI Retro",
+        "Arquitectura Híbrida Tauri + FastAPI",
+        "Integración de Librerías yt-dlp/ffmpeg",
+        "Sistema de Archivos Jerárquico Local",
+        "Validación de Seguridad y Autenticación",
+        "Ingeniería de Scripts de Build (.bat)"
+      ],
+      "metrics": [
+        "App Desktop Nativa Windows vía Tauri",
+        "Integración nativa con Windows Explorer",
+        "Multi-usuario local con hashes bcrypt",
+        "Conversión automatizada MP4/MP3",
+        "Sistema de carpetas y archivos en disco",
+        "Polling de progreso de descarga en tiempo real"
+      ],
+      "ai_usage": "Utilicé la IA para generar esqueletos de estilos CSS inspirados en Windows XP/7 y acelerar la integración inicial de Tauri con Rust. Toda la manipulación segura del sistema de archivos fue validada manualmente.",
+      "learnings": "Dominio de la integración entre Rust (Tauri), Python (FastAPI) y Node.js, control de procesos secundarios del sistema operativo y manipulación segura del sistema de archivos de Windows."
     },
     "lolassistant": {
       "title": "Asistente Táctico LoL",
-      "description": "Herramienta web interactiva para análisis de drafts y lectura táctica de composiciones en League of Legends, sincronizada en tiempo real vía Riot Data Dragon API. Filtra campeones por carril y rol, genera informes tácticos detallados con balance AP/AD, teamfight, CC y movilidad."
+      "description": "Herramienta web interactiva para optimizar la planificación estratégica y la toma de decisiones durante la fase de selección de campeones (Draft) en League of Legends. Desarrollada con React 19, Vite 6, Tailwind CSS v4 y TanStack Query v5, consume en tiempo real la Riot Data Dragon API. Analiza composiciones 5v5 o líneas 1v1/2v2, generando informes de poder en teamfight, control de masas y picos de fuerza.",
+      "problem": "Jugadores y equipos de eSports disponen de pocos segundos durante el Draft para analizar 10 campeones e identificar debilidades de la composición rival.",
+      "solution": "Panel táctico en tiempo real que calcula automáticamente el equilibrio de daño, poder de pelea en equipo y control de masas, ofreciendo recomendaciones estratégicas.",
+      "architecture": "Aplicación web de alto rendimiento desarrollada con React 19, Vite 6 y Tailwind CSS v4. Utiliza TanStack Query v5 para gestión de caché asíncrono con la API de Riot Games.",
+      "architecture_flow": ["React 19 + Vite 6", "TanStack Query v5 (Caché)", "Riot Data Dragon API", "GitHub Actions (CI/CD)"],
+      "impact": [
+        "Análisis táctico en tiempo real para fase de Drafts",
+        "Lectura de composiciones 5v5 y líneas 1v1/2v2",
+        "Sincronización oficial vía Riot Data Dragon API",
+        "Cálculo automatizado de curva de daño y CC",
+        "Deploy 100% automatizado en GitHub Pages vía CI/CD"
+      ],
+      "role": [
+        "Modelado de Algoritmos de Lectura Táctica",
+        "Desarrollo UI con Tailwind CSS v4",
+        "Integración Riot Data Dragon API",
+        "Gestión de Caché con React Query",
+        "Configuración de Pipeline CI/CD GitHub Actions",
+        "Pruebas de Responsividad & UX"
+      ],
+      "metrics": [
+        "React 19 + Vite 6 + Tailwind CSS v4",
+        "Sincronización en tiempo real con API oficial de Riot",
+        "Análisis táctico para Modos 5v5 y Línea (1v1 / 2v2)",
+        "Informes dinámicos de curva de daño y CC",
+        "Deploy 100% automatizado en GitHub Pages vía CI/CD",
+        "Caché asíncrono inteligente con TanStack Query v5"
+      ],
+      "ai_usage": "La IA se empleó para auxiliar en la estructuración inicial de constantes estadísticas de campeones. El diseño visual inspirado en el cliente oficial de LoL y la lógica de matchups fueron supervisados directamente.",
+      "learnings": "Uso avanzado de TanStack Query v5 para consumo eficiente de API externa con caché automatizado, creación de flujos de CI/CD en GitHub Actions y estilización moderna."
     }
+  },
+  "ai_workflow": {
+    "section_title": "Cómo Trabajo con IA",
+    "section_subtitle": "Transparencia total sobre el uso de la IA como herramienta de productividad",
+    "statement_title": "Ingeniería de Software con Productividad Asistida",
+    "statement_desc": "Utilizo la IA como una herramienta de productividad para acelerar tareas repetitivas y código inicial. Todas las decisiones de arquitectura, modelado de datos, seguridad, integración, revisión técnica y aseguramiento de calidad (QA) son ejecutadas y validadas por mí.",
+    "process_title": "Mi Proceso de Desarrollo",
+    "steps": [
+      { "number": "01", "title": "Problema & Investigación", "desc": "Comprensión de la necesidad real del usuario y definición de requisitos." },
+      { "number": "02", "title": "Arquitectura & Diseño", "desc": "Modelado de base de datos, APIs REST, contratos y seguridad." },
+      { "number": "03", "title": "Implementación Asistida", "desc": "Construcción de código acelerada por IA con estricta orientación." },
+      { "number": "04", "title": "Revisión Técnica & QA", "desc": "Auditoría de código, seguridad (OWASP), refactorización y pruebas." }
+    ]
   },
   "footer": {
     "made_with": "Hecho con",
     "and": "y",
-    "vibe_coding": "vibe coding",
+    "vibe_coding": "IA como herramienta de soporte",
     "rights": "Todos los derechos reservados.",
     "by": "por Mateus Wolf"
   }

@@ -78,6 +78,7 @@ export default function Navbar() {
   const navLinks = [
     { href: '#home', label: t('nav.home') },
     { href: '#about', label: t('nav.about') },
+    { href: '#ai-workflow', label: t('nav.process') },
     { href: '#projects', label: t('nav.projects') },
   ]
 

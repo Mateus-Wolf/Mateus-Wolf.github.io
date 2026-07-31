@@ -2,49 +2,183 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "process": "Process",
     "projects": "Projects",
     "contact": "Contact"
   },
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Mateus Wolf",
-    "role": "Junior QA & ADS Technologist",
-    "subtitle": "Exploring the frontier of AI-assisted development",
-    "cta_projects": "See Projects",
+    "role": "QA Engineer | Front-end Developer",
+    "subtitle": "Professional QA with experience in software quality and modern application developer using React, FastAPI, and AI as a productivity tool.",
+    "cta_projects": "See Personal Projects",
     "cta_github": "GitHub",
     "cta_linkedin": "LinkedIn"
   },
   "about": {
     "section_title": "About Me",
-    "bio_1": "I'm a Junior QA Engineer working with manual testing, test case creation and execution, feature validation, and constant communication with the development team to ensure quality delivery.",
-    "bio_2": "As a Systems Analysis and Development Technologist graduated from UNICESUSC, I've been exploring the technical side of software development through vibe coding with AI agents — defining scope, architecting solutions, and orchestrating multiple agents throughout development.",
-    "bio_3": "I'm interested in growing in the Software Quality field, especially in manual testing, robust scenario creation, and eventually automated testing.",
-    "skills_title": "Skills & Interests",
-    "skills": ["Manual QA", "Test Cases", "Vibe Coding", "AI Agents", "React", "Python", "Git", "Supabase", "Systems Analysis", "Claude", "Gemini"]
+    "bio_1": "My professional experience is focused on Software Quality Assurance (Manual QA, test case creation and execution, feature validation, and continuous communication with development teams). In parallel, for learning and technical growth, I build personal study projects using React, FastAPI, and Supabase, applying AI as a tool to accelerate learning while maintaining my own code review and validation.",
+    "goals_title": "🎯 What I'm Looking For (Career Objective)",
+    "goals": [
+      "QA Manual / QA Engineer",
+      "Front-end Developer (React)"
+    ],
+    "skills_title": "Core Stack & Competencies",
+    "stack": {
+      "frontend": {
+        "title": "🎨 Front-end",
+        "items": ["React", "TypeScript", "Tailwind CSS", "Vite"]
+      },
+      "backend": {
+        "title": "⚙️ Back-end & Database",
+        "items": ["FastAPI", "Python", "Supabase", "PostgreSQL"]
+      },
+      "tools": {
+        "title": "🛠️ Tools",
+        "items": ["Git", "GitHub", "Figma", "Postman"]
+      },
+      "qa": {
+        "title": "🧪 QA & Quality",
+        "items": ["Test cases", "Exploratory testing", "Functional validation", "Documentation"]
+      }
+    }
   },
   "projects": {
-    "section_title": "Projects",
-    "section_subtitle": "Built with vibe coding and AI agents",
-    "badge": "Vibe Coding + AI Agents",
+    "section_title": "Personal Projects",
+    "section_subtitle": "Personal projects built for study, practice, and technical growth using AI as a support tool",
+    "badge": "Personal Study Project",
     "view_github": "View on GitHub",
     "view_live": "View Live Demo",
+    "view_details": "View Project Details",
+    "modal": {
+      "problem": "📌 The Problem",
+      "solution": "💡 The Solution",
+      "architecture": "🏗 Architecture & Technologies",
+      "architecture_flow": "🔄 Application Flow",
+      "role": "👤 My Role",
+      "metrics": "📊 Key Metrics & Highlights",
+      "impact": "⚡ High-Impact Highlights",
+      "ai_usage": "🤖 Responsible AI Usage",
+      "learnings": "📚 Key Learnings & Takeaways",
+      "close": "Close"
+    },
     "velo": {
       "title": "Velo",
-      "description": "Full-featured web scheduling system for freelance professionals working across multiple locations (clinics, studios, offices). I defined the problem, architected the solution, made all product and architecture decisions, and orchestrated multiple AI agents throughout the entire development."
+      "description": "Full-stack scheduling platform built to solve the complexity faced by independent professionals working across multiple locations with separate hours and rules. Powered by FastAPI and PostgreSQL/Supabase, it features encrypted medical records, Firebase push notifications, a Gemini AI natural language scheduling assistant, and financial report exports with 2FA/JWT security.",
+      "problem": "Freelance professionals (psychologists, physical therapists, trainers) work at multiple locations and face scheduling conflicts, client no-shows, and unorganized, non-secure records.",
+      "solution": "A centralized web platform allowing professionals to register multiple workplaces with independent hours, accept public bookings, send automated push alerts, and manage encrypted medical records.",
+      "architecture": "Decoupled REST architecture. Python backend with FastAPI, SQLAlchemy, JWT + 2FA email auth, PostgreSQL (Supabase). Frontend SPA built with React and Zustand state management.",
+      "architecture_flow": ["React (Frontend SPA)", "FastAPI (REST API)", "Supabase / PostgreSQL", "Firebase & Gemini"],
+      "impact": [
+        "Multi-clinic and location management",
+        "Natural language AI assistant (Gemini)",
+        "Push notifications via Firebase FCM",
+        "JWT Auth + 2FA via Email",
+        "Financial report exports in PDF and Excel"
+      ],
+      "role": [
+        "Product & Scope Definition",
+        "Data & Database Architecture",
+        "FastAPI REST API Development",
+        "Google Gemini & Firebase Integration",
+        "Medical Records Encryption",
+        "Technical Code Review, QA & Validation"
+      ],
+      "metrics": [
+        "17 Pages & 12 React Components",
+        "16 REST Routers in FastAPI API",
+        "JWT Auth with 2FA Email Verification",
+        "Push Notifications via Firebase FCM",
+        "Integrated AI Assistant (Gemini API)",
+        "Financial Report Exports (Excel & PDF)"
+      ],
+      "ai_usage": "AI was used to streamline backend boilerplate code and React components. All relational data modeling, workplace permissions, JWT security, and business rules were designed and manually reviewed.",
+      "learnings": "Deepened expertise in 2FA email authentication, httpOnly cookie refresh token management, multi-tenant data isolation, and asynchronous API orchestration."
     },
     "homedownloader": {
       "title": "Home Downloader",
-      "description": "Windows desktop application focused on downloading and organizing YouTube videos and audio. Features a hierarchical folder system, multi-user support, and direct File Explorer integration. Responsible for product definition, architecture, and final validation."
+      "description": "Windows desktop application featuring a nostalgic UI inspired by Windows XP and 7, created to streamline and organize local YouTube video/audio downloads directly within the file system. Built with Tauri (Rust), React, and a Python FastAPI backend, it integrates natively with Windows File Explorer. Features multi-user hierarchical folder management, media processing via yt-dlp and ffmpeg, and secure local JWT authentication.",
+      "problem": "Difficulty downloading and organizing YouTube videos/audio directly into local Windows folder structures without ads or untrusted websites.",
+      "solution": "A native Windows desktop app with a friendly retro UI (Windows XP/7) that downloads via yt-dlp/ffmpeg and automatically organizes files into user directories.",
+      "architecture": "Hybrid desktop application built with Tauri (Rust) wrapping the React frontend, connected to a local Python FastAPI micro-backend for system and media command execution.",
+      "architecture_flow": ["Tauri (Rust / UI XP/7)", "FastAPI (Micro-backend)", "yt-dlp & ffmpeg", "Windows File System"],
+      "impact": [
+        "Nostalgic UI inspired by Windows XP and 7",
+        "Automated video (MP4) and audio (MP3) downloads",
+        "Native Windows File Explorer integration",
+        "Local multi-user auth with bcrypt hashing",
+        "Real-time download progress polling"
+      ],
+      "role": [
+        "Product Concept & Retro UI Design",
+        "Tauri + FastAPI Hybrid Architecture",
+        "yt-dlp/ffmpeg Library Integration",
+        "Hierarchical Local Filesystem Design",
+        "Authentication Security Validation",
+        "Build Automation Scripts (.bat)"
+      ],
+      "metrics": [
+        "Native Windows Desktop App via Tauri",
+        "Native Windows File Explorer Integration",
+        "Multi-user Support with bcrypt Hashing",
+        "Automated MP4 / MP3 Conversion",
+        "Disk File & Folder Management",
+        "Real-time Download Progress Polling"
+      ],
+      "ai_usage": "AI was used to scaffold Windows XP/7 CSS styling and accelerate initial Tauri-Rust IPC integration. All OS path handling and download error recovery were manually validated.",
+      "learnings": "Mastered cross-technology integration between Rust (Tauri), Python (FastAPI), and Node.js, OS child process control for media conversion, and safe Windows filesystem manipulation."
     },
     "lolassistant": {
       "title": "LoL Tactical Assistant",
-      "description": "Interactive web tool for draft analysis and tactical composition reading in League of Legends, synced in real time via the Riot Data Dragon API. Filter champions by lane and role, generate detailed tactical reports with AP/AD balance, teamfight, CC, and mobility metrics."
+      "description": "Interactive web tool designed to enhance strategic planning and decision-making during the champion draft phase in League of Legends. Built with React 19, Vite 6, Tailwind CSS v4, and TanStack Query v5, it syncs in real time with the Riot Data Dragon API. Analyzes 5v5 team compositions or 1v1/2v2 lane matchups to generate detailed teamfight, CC, and power spike reports.",
+      "problem": "Esports players and teams have only seconds during the draft phase to analyze 10 champions, identify composition weaknesses, and plan match strategy.",
+      "solution": "Real-time tactical dashboard that automatically calculates AP/AD damage balance, teamfight power, CC metrics, and power spikes, providing immediate item and win-condition recommendations.",
+      "architecture": "High-performance web app built with React 19, Vite 6, and Tailwind CSS v4. Uses TanStack Query v5 for async caching of Riot Games API calls, with automated GitHub Actions CI/CD deployment.",
+      "architecture_flow": ["React 19 + Vite 6", "TanStack Query v5 (Cache)", "Riot Data Dragon API", "GitHub Actions (CI/CD)"],
+      "impact": [
+        "Real-time tactical analysis for Draft phase",
+        "5v5 composition & lane matchup reading",
+        "Official sync via Riot Data Dragon API",
+        "Automated damage curve & CC calculation",
+        "100% Automated CI/CD deploy on GitHub Pages"
+      ],
+      "role": [
+        "Tactical Reading Algorithm Modeling",
+        "UI Development with Tailwind CSS v4",
+        "Riot Data Dragon API Integration",
+        "React Query Caching Strategy",
+        "GitHub Actions CI/CD Pipeline Setup",
+        "Responsiveness & UX Testing"
+      ],
+      "metrics": [
+        "React 19 + Vite 6 + Tailwind CSS v4",
+        "Real-time Sync with Official Riot API",
+        "Tactical Analysis for 5v5 & Lane Modes",
+        "Dynamic Damage Curve & CC Reports",
+        "100% Automated CI/CD Deploy to GitHub Pages",
+        "Async Smart Caching via TanStack Query v5"
+      ],
+      "ai_usage": "AI assisted in structuring initial statistical constants for champions. The visual design inspired by the official LoL client, matchup logic, and CI/CD pipelines were developed under direct human supervision.",
+      "learnings": "Advanced usage of TanStack Query v5 for efficient external API caching, creating GitHub Actions CI/CD deployment workflows, and modern utility-first CSS styling."
     }
+  },
+  "ai_workflow": {
+    "section_title": "How I Work with AI",
+    "section_subtitle": "Complete transparency regarding the use of AI as a productivity tool",
+    "statement_title": "Productivity-Assisted Software Engineering",
+    "statement_desc": "I use AI as a productivity tool to accelerate repetitive tasks, boilerplate code, and initial prototyping. All architectural decisions, data modeling, security, integrations, technical code reviews, and quality assurance (QA) are executed and verified by me.",
+    "process_title": "My Development Process",
+    "steps": [
+      { "number": "01", "title": "Problem & Research", "desc": "Understanding user pain points and defining product requirements." },
+      { "number": "02", "title": "Architecture & Design", "desc": "Database modeling, REST API contracts, and security architecture." },
+      { "number": "03", "title": "Assisted Implementation", "desc": "AI-accelerated coding under strict human guidance and structured prompts." },
+      { "number": "04", "title": "Technical Review & QA", "desc": "Code auditing, OWASP security checks, refactoring, and testing." }
+    ]
   },
   "footer": {
     "made_with": "Made with",
     "and": "and",
-    "vibe_coding": "vibe coding",
+    "vibe_coding": "AI as a support tool",
     "rights": "All rights reserved.",
     "by": "by Mateus Wolf"
   }
