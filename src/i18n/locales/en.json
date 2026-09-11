@@ -160,6 +160,85 @@
       ],
       "ai_usage": "AI assisted in structuring initial statistical constants for champions. The visual design inspired by the official LoL client, matchup logic, and CI/CD pipelines were developed under direct human supervision.",
       "learnings": "Advanced usage of TanStack Query v5 for efficient external API caching, creating GitHub Actions CI/CD deployment workflows, and modern utility-first CSS styling."
+    },
+    "musicplayer": {
+      "title": "MusicPlayer",
+      "description": "Complete local music app with a React Native/Expo mobile frontend and a local Python server. After download, the library, playlists, history, and playback work fully offline, with structured metadata and shuffle support.",
+      "problem": "Cloud-dependent music services make it harder to access a library without a connection or to keep downloaded files under the user's local control.",
+      "solution": "A mobile experience that downloads tracks and playlists, organizes the library on the device, and keeps playback, playlists, and history available locally.",
+      "architecture": "Decoupled local architecture: a React Native app built with Expo consumes a FastAPI REST API. The backend uses SQLite for persistence and yt-dlp to download tracks/playlists, extract metadata, and serve files over the local network.",
+      "architecture_flow": ["React Native + Expo", "FastAPI (Local REST API)", "SQLite (Persistence)", "yt-dlp & Local Files"],
+      "impact": [
+        "100% offline playback after download",
+        "YouTube track and playlist downloads",
+        "Local library, playlists, and history",
+        "Metadata with title, artist, thumbnail, and duration",
+        "Shuffle across the full library and playlists"
+      ],
+      "role": [
+        "Product Concept & Scope",
+        "Mobile + Local Backend Architecture",
+        "React Native/Expo App Development",
+        "FastAPI REST API Development",
+        "Local SQLite Persistence",
+        "Technical Code Review, QA & Validation"
+      ],
+      "metrics": [
+        "Mobile frontend with React Native + Expo",
+        "Local Python backend with FastAPI",
+        "Local persistence with SQLite",
+        "Track and playlist downloads via yt-dlp",
+        ".mp4 files with structured metadata",
+        "Playback and management without cloud dependency"
+      ],
+      "ai_usage": "AI was used as a support tool to accelerate implementation tasks and early prototyping. The local architecture, library rules, app-to-backend integration, and experience validation were manually reviewed.",
+      "learnings": "Deepened my knowledge of integrating React Native/Expo with a local backend, managing media files and metadata, and building a mobile experience that remains functional without cloud connectivity."
+    },
+    "tournamentmanager": {
+      "title": "Fearless Tournament Manager",
+      "description": "A complete League of Legends tournament management system with Fearless Draft support, Riot Data Dragon champion synchronization, and control over teams, players, matches, and brackets.",
+      "problem": "Running competitive tournaments requires managing registrations, rosters, matches, results, and draft-specific rules in one reliable workflow.",
+      "solution": "A full-stack platform that centralizes tournament operations, syncs official champion data, and provides a foundation for tracking teams, players, matches, and elimination stages.",
+      "architecture": "Decoupled architecture with a React + Vite and TailwindCSS frontend, a Python FastAPI REST backend, asynchronous PostgreSQL persistence through SQLAlchemy, and Riot API/Data Dragon integration.",
+      "architecture_flow": ["React + Vite (Frontend)", "FastAPI (REST API)", "PostgreSQL + SQLAlchemy", "Riot API / Data Dragon"],
+      "impact": ["League of Legends tournament management", "Support for the competitive Fearless Draft rule", "Champion synchronization through Data Dragon", "Team, player, and match management", "Bracket and result tracking"],
+      "role": ["Product & Scope Definition", "Frontend + Backend Architecture", "FastAPI REST API Development", "PostgreSQL data modeling and persistence", "Riot API/Data Dragon integration", "Technical Review, QA, and Validation"],
+      "metrics": ["React + Vite frontend", "Python backend with FastAPI", "Asynchronous PostgreSQL persistence", "Fearless Draft for competitive matches", "Champion data synced with the Riot API", "Modular frontend and backend codebase"],
+      "ai_usage": "AI was used as a support tool to accelerate implementation and prototyping. Business rules, architecture, Riot API integration, and technical validation were manually reviewed.",
+      "learnings": "Deepened my knowledge of competitive-system modeling, external game API integrations, decoupled full-stack architecture, and tournament workflow organization."
+    },
+    "top5movie": {
+      "title": "My Top 5",
+      "description": "A web app for creating a personalized list of five favorite movies, choosing a visual style, and exporting the result as a PNG image to share. The experience runs entirely in the browser, without server-side storage, using TMDB for movie titles, posters, genres, and release years.",
+      "problem": "Choosing and sharing a movie list often means manually assembling content in generic tools, without an experience designed around cinematic recommendations.",
+      "solution": "A focused interface for searching movies, organizing a Top 5 with reordering, applying visual templates, and generating a social-ready image.",
+      "architecture": "A React + Vite single-page application. It consumes the TMDB API for movie data and uses html-to-image to turn the visual card into a PNG. All state stays in the browser, with no backend or personal-data persistence.",
+      "architecture_flow": ["React + Vite", "TMDB API", "Top 5 List + Templates", "PNG Export / Sharing"],
+      "impact": [
+        "Movie search powered by TMDB data",
+        "List reordering and movie removal",
+        "Visual templates for different styles",
+        "PNG export of the final card",
+        "Local experience without accounts or a database"
+      ],
+      "role": [
+        "Product & Experience Definition",
+        "React interface development",
+        "TMDB API integration",
+        "Cinematic template design",
+        "Card export with html-to-image",
+        "Internationalization, QA, and responsive validation"
+      ],
+      "metrics": [
+        "React + Vite",
+        "TMDB API integration",
+        "Five movies organized per list",
+        "PNG card export",
+        "Three visual templates",
+        "100% client-side application"
+      ],
+      "ai_usage": "AI was used as a support tool to accelerate interface prototyping and repetitive tasks. The Top 5 flow, templates, TMDB integration, and end-to-end validation were manually reviewed.",
+      "learnings": "Deepened my knowledge of content-oriented interface composition, external API integration, browser-based image generation, and lightweight shareable client-side experiences."
     }
   },
   "ai_workflow": {

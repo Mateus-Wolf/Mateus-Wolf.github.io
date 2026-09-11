@@ -160,6 +160,85 @@
       ],
       "ai_usage": "A IA foi empregada para auxiliar na estruturação inicial das constantes de cálculos estatísticos dos campeões. O design visual inspirado no cliente League of Legends, a lógica de matchups e a configuração do CI/CD foram construídos sob minha supervisão direta.",
       "learnings": "Uso avançado do TanStack Query v5 para gerenciamento eficiente de requisições de API externa com cache automatizado, criação de fluxos de CI/CD no GitHub Actions e técnicas modernas de estilização com Tailwind CSS v4."
+    },
+    "musicplayer": {
+      "title": "MusicPlayer",
+      "description": "Aplicativo completo para gerenciar e reproduzir músicas localmente, com frontend mobile em React Native/Expo e servidor local em Python. Após o download, biblioteca, playlists, histórico e reprodução funcionam de forma totalmente offline, com metadados estruturados e suporte a shuffle.",
+      "problem": "A dependência de serviços em nuvem dificulta o acesso à biblioteca musical quando não há conexão ou quando o usuário quer manter seus arquivos sob controle local.",
+      "solution": "Uma experiência mobile que baixa faixas e playlists, organiza a biblioteca no dispositivo e mantém reprodução, playlists e histórico disponíveis localmente.",
+      "architecture": "Arquitetura local desacoplada: frontend mobile em React Native com Expo consumindo uma API REST em FastAPI. O backend usa SQLite para persistência e yt-dlp para baixar faixas/playlists, extrair metadados e disponibilizar os arquivos na rede local.",
+      "architecture_flow": ["React Native + Expo", "FastAPI (API REST local)", "SQLite (Persistência)", "yt-dlp & Arquivos locais"],
+      "impact": [
+        "Reprodução 100% offline após o download",
+        "Download de faixas e playlists do YouTube",
+        "Biblioteca, playlists e histórico locais",
+        "Metadados com título, artista, thumbnail e duração",
+        "Shuffle na biblioteca completa e em playlists"
+      ],
+      "role": [
+        "Concepção do Produto & Escopo",
+        "Arquitetura Mobile + Backend Local",
+        "Desenvolvimento do App React Native/Expo",
+        "Desenvolvimento da API REST FastAPI",
+        "Persistência local com SQLite",
+        "Revisão Técnica, QA e Validação"
+      ],
+      "metrics": [
+        "Frontend Mobile em React Native + Expo",
+        "Backend local em Python com FastAPI",
+        "Persistência local com SQLite",
+        "Downloads de músicas e playlists via yt-dlp",
+        "Arquivos .mp4 com metadados estruturados",
+        "Reprodução e gerenciamento sem dependência de nuvem"
+      ],
+      "ai_usage": "A IA foi utilizada como ferramenta de suporte para acelerar tarefas de implementação e prototipação. As decisões de arquitetura local, regras de biblioteca, integração entre o app e o backend e validação da experiência foram revisadas manualmente.",
+      "learnings": "Aprofundei conhecimentos na integração entre React Native/Expo e um backend local, no gerenciamento de arquivos de mídia e metadados, e na construção de uma experiência mobile funcional mesmo sem conexão com a nuvem."
+    },
+    "tournamentmanager": {
+      "title": "Fearless Tournament Manager",
+      "description": "Sistema completo para gerenciar torneios de League of Legends com suporte a Fearless Draft, sincronização de campeões via Riot Data Dragon e controle de times, jogadores, partidas e chaveamento.",
+      "problem": "Organizar torneios competitivos exige controlar inscrições, elencos, partidas, resultados e regras específicas de draft em um único fluxo confiável.",
+      "solution": "Uma plataforma full-stack que centraliza a gestão do torneio, sincroniza dados oficiais de campeões e oferece uma base para acompanhar times, jogadores, partidas e fases eliminatórias.",
+      "architecture": "Arquitetura desacoplada com frontend em React + Vite e TailwindCSS, backend REST em Python com FastAPI, persistência PostgreSQL via SQLAlchemy assíncrono e integração com a Riot API/Data Dragon.",
+      "architecture_flow": ["React + Vite (Frontend)", "FastAPI (API REST)", "PostgreSQL + SQLAlchemy", "Riot API / Data Dragon"],
+      "impact": ["Gerenciamento de torneios de League of Legends", "Suporte à regra competitiva Fearless Draft", "Sincronização de campeões via Data Dragon", "Controle de times, jogadores e partidas", "Acompanhamento de chaveamento e resultados"],
+      "role": ["Concepção do Produto & Escopo", "Arquitetura Frontend + Backend", "Desenvolvimento da API REST FastAPI", "Modelagem e persistência PostgreSQL", "Integração com Riot API/Data Dragon", "Revisão Técnica, QA e Validação"],
+      "metrics": ["Frontend em React + Vite", "Backend em Python com FastAPI", "Persistência PostgreSQL assíncrona", "Fearless Draft para partidas competitivas", "Dados de campeões sincronizados com a Riot API", "Código organizado em módulos de frontend e backend"],
+      "ai_usage": "A IA foi utilizada como ferramenta de suporte para acelerar implementação e prototipação. A definição das regras de negócio, arquitetura, integração com a Riot API e validação técnica foram revisadas manualmente.",
+      "learnings": "Aprofundei conhecimentos em modelagem de sistemas competitivos, integração com APIs externas de jogos, arquitetura full-stack desacoplada e organização de fluxos de torneio."
+    },
+    "top5movie": {
+      "title": "Meu Top 5",
+      "description": "Aplicação web para criar uma lista personalizada com os cinco filmes favoritos, escolher um estilo visual e exportar o resultado como imagem PNG para compartilhar. A experiência roda inteiramente no navegador, sem salvar dados em servidor, usando a TMDB para buscar títulos, pôsteres, gêneros e anos.",
+      "problem": "Escolher e compartilhar uma lista de filmes costuma exigir montagem manual em ferramentas genéricas, sem uma experiência visual pensada para recomendações cinematográficas.",
+      "solution": "Uma interface simples para pesquisar filmes, organizar o Top 5 com reordenação, aplicar templates visuais e gerar uma imagem pronta para redes sociais.",
+      "architecture": "Single-page application em React + Vite. A aplicação consulta a API da TMDB para dados dos filmes e usa html-to-image para transformar o card visual em PNG. Todo o estado é mantido no navegador, sem backend ou persistência de dados pessoais.",
+      "architecture_flow": ["React + Vite", "TMDB API", "Lista Top 5 + Templates", "Exportação PNG / Compartilhamento"],
+      "impact": [
+        "Busca de filmes com dados da TMDB",
+        "Lista com reordenação e remoção de títulos",
+        "Templates visuais para diferentes estilos",
+        "Exportação do resultado em imagem PNG",
+        "Experiência local sem cadastro ou banco de dados"
+      ],
+      "role": [
+        "Concepção do Produto & Experiência",
+        "Desenvolvimento da interface React",
+        "Integração com a API da TMDB",
+        "Criação dos templates cinematográficos",
+        "Exportação de cards via html-to-image",
+        "Internacionalização, QA e validação responsiva"
+      ],
+      "metrics": [
+        "React + Vite",
+        "Integração com a API da TMDB",
+        "5 filmes organizados por lista",
+        "Exportação de cards em PNG",
+        "3 templates visuais",
+        "Aplicação 100% client-side"
+      ],
+      "ai_usage": "A IA foi utilizada como ferramenta de suporte para acelerar a prototipação da interface e tarefas repetitivas. A experiência de montagem do Top 5, os templates, a integração com a TMDB e a validação do fluxo foram revisados manualmente.",
+      "learnings": "Aprofundei conhecimentos em composição de interfaces orientadas a conteúdo, integração com APIs externas, geração de imagens no navegador e criação de experiências client-side leves e compartilháveis."
     }
   },
   "ai_workflow": {

@@ -44,6 +44,45 @@ const PROJECTS = [
     ],
     isVibeCoding: true,
   },
+  {
+    key: 'musicplayer',
+    githubUrl: 'https://github.com/Mateus-Wolf/MusicPlayer',
+    tags: [
+      { label: 'React Native' },
+      { label: 'Expo' },
+      { label: 'FastAPI' },
+      { label: 'SQLite' },
+      { label: 'yt-dlp' },
+      { label: 'Offline-first' },
+    ],
+    isVibeCoding: true,
+  },
+  {
+    key: 'tournamentmanager',
+    githubUrl: 'https://github.com/Mateus-Wolf/TournamentManager',
+    tags: [
+      { label: 'React + Vite' },
+      { label: 'TailwindCSS' },
+      { label: 'FastAPI' },
+      { label: 'PostgreSQL' },
+      { label: 'Riot API / Data Dragon' },
+      { label: 'Fearless Draft' },
+    ],
+    isVibeCoding: true,
+  },
+  {
+    key: 'top5movie',
+    githubUrl: 'https://github.com/Mateus-Wolf/top5movie',
+    liveUrl: 'https://mateus-wolf.github.io/top5movie/',
+    tags: [
+      { label: 'React' },
+      { label: 'Vite' },
+      { label: 'TMDB API' },
+      { label: 'html-to-image' },
+      { label: 'i18n' },
+    ],
+    isVibeCoding: true,
+  },
 ]
 
 export default function Projects() {
